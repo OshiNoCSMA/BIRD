@@ -33,7 +33,6 @@ Our implementation code is tested on Tesla V100 PCIE GPU Platform with 32 GB mem
 
 ### Backbone-only training
 For **backbone-only** training, use `--aug_type=None` or omit `--aug_type` directly.
-e.g.:
 ```bash
 python main.py --dataset=QKV --backbone=SA
 ```
@@ -43,7 +42,8 @@ For our **BIRD** framework, the required command form is:
 ```bash
 python main.py --dataset=[QKV, QKA, UB] --backbone=SA --aug_type=BIRD --SSL=True --mode=[SR, MBSR, BSSR]
 ```
-e.g:
+
+e.g.:
 ```bash
 python main.py --dataset=QKV --backbone=SA --aug_type=BIRD --SSL=True --mode=MBSR
 ```
