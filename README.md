@@ -1,14 +1,9 @@
 # BIRD
-
 Behavior-Informed Representation Diffusion for Sequential Recommendation
-
 ***
 
 ## 📌 Overview
-
 ![](MBSR.png)
-***
-
 ***
 
 ## 🧩 Framework Illustration
@@ -20,12 +15,10 @@ Behavior-Informed Representation Diffusion for Sequential Recommendation
 - PyTorch
 - NumPy
 - FAISS
-
 ***
 
 ## 🗂️ Dataset
 We use the dataset provided in **Tenrec: A Large-scale Multipurpose Benchmark Dataset for Recommender Systems (NeurIPS'22)**, sourced from the Tencent platform. For more information about the original data, please refer to [here](https://github.com/yuangh-x/2022-NIPS-Tenrec).
-
 ***
 
 ## 🚀 Commands
@@ -50,7 +43,7 @@ python main.py --dataset=QKV --backbone=SA
 For our BIRD framework, the required command form is:
 
 ```bash
-python main.py --dataset=[`QKV`, `QKA`, `UB`] --backbone=SA --aug_type=BIRD --SSL=True --mode=[`SR`, `MBSR`, `BSSR`]
+python main.py --dataset=[QKV, QKA, UB] --backbone=SA --aug_type=BIRD --SSL=True --mode=[SR, MBSR, BSSR]
 ```
 
 Example:
@@ -67,9 +60,7 @@ python main.py --dataset=QKV --backbone=SA --aug_type=BIRD --SSL=True --mode=MBS
 ```
 
 If evaluating the BIRD setting, keep the BIRD-related arguments consistent with the checkpoint configuration.
-
 ***
 
 ## 📎 Citation
-
 ***
