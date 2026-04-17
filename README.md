@@ -1,13 +1,13 @@
-# BIRD <img src="bird_logo.png" alt="BIRD" height="30">
+# BIRD <img src="bird_logo.png" alt="BIRD" height="25">
 Behavior-Informed Representation Diffusion for Sequential Recommendation 
 ***
 
 ## 📌 Overview
-![](moti_illustration_v3-eps-converted-to.pdf)
+![](MBSR.png)
 ***
 
 ## 🧩 Framework Illustration
-![](BIRD_framework_v2-eps-converted-to.pdf)
+![](BIRD.png)
 ***
 
 ## ⚙️ Requirements
