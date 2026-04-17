@@ -20,7 +20,7 @@ class MultiBehaviorSequentialDataset(AbstractDatatset):
 
                 behavior_set = [int(b) for b in line.rstrip().split(',')[4:]]
 
-                # 这里我们忽略掉全为0的set(真实的负反馈)
+                # Here we ignore the set that is all zeros (the true negative feedback).
                 if bt != 0:
                     self.userset.add(u)
                     self.itemset.add(i)
