@@ -1,0 +1,113 @@
+BIRD:
+  SSL: false
+  attn_dropout_prob: 0.3
+  beta_end: 0.02
+  beta_start: 0.0001
+  bidirectional: false
+  bird_aug_type: random
+  bird_beta: 0.1
+  bird_gamma: 0.7
+  bird_ptb_cl_type: last
+  bird_tao: 0.2
+  btenc_heads: 1
+  btenc_num_blocks: 1
+  cov_acti: square
+  ddim_step: 100
+  diffu_loss_type: BCE
+  hidden_dropout_prob: 0.3
+  mode: SR
+  perturb_coef: 0.0
+  prob_cl_coef: 0.0
+  ratio: 1.0
+  rescale_timesteps: true
+  scale: true
+  sche_name: linear
+  timesteps: 1000
+CL4SR:
+  cl4sr_aug_type: random
+  cl4sr_beta: 0.8
+  cl4sr_cl_type: mean
+  cl4sr_cl_weight: 0.1
+  cl4sr_gamma: 0.5
+  cl4sr_n_views: 2
+  cl4sr_tao: 0.1
+Caser:
+CoSeRec:
+  aug_seq_threshold: 12
+  coserec_aug_type: random
+  coserec_aug_type_for_short: SIMRC
+  coserec_aug_warm_up_epochs: 100
+  coserec_beta: 0.2
+  coserec_cl_weight: 0.1
+  coserec_gamma: 0.7
+  coserec_ins_rate: 0.5
+  coserec_n_views: 2
+  coserec_sim_model_name: ItemCF_IUF
+  coserec_sim_model_type: offline
+  coserec_sub_rate: 0.1
+  coserec_tao: 0.2
+  max_insert_num_per_pos: 1
+  noise_ratio: 0.0
+DROS:
+  dro_alpha: 0.0
+  dro_beta: 1.0
+DuoRec:
+  contrast: us_x
+  duorec_lmd: 0.1
+  lmd_sem: 0.1
+GRU4Rec:
+ICLRec:
+  cf_weight: 0.2
+  contrast_type: Hybrid
+  iclrec_aug_type: random
+  iclrec_beta: 0.2
+  iclrec_gamma: 0.7
+  iclrec_n_views: 2
+  iclrec_noise_ratio: 0.0
+  iclrec_tao: 0.2
+  intent_cf_weight: 0.5
+  num_intent_clusters: '256'
+  seq_repr_instance_cl_type: concatenate
+  seq_repr_type: mean
+  warm_up_epochs: 0
+MCLRec:
+  mclrec_beta: 0.01
+  mclrec_lmd: 0.0
+  use_rl: true
+Main:
+  config_files: ./config/
+  dataset: Beauty
+  output_dir: ./output
+Model:
+  backbone: SA
+  hidden_dims: 64
+  init_std: 0.02
+  maxlen: 50
+  'no': 1
+  pert_init_std: 0.02
+Optimizer:
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  weight_decay: 0.0
+SASRec:
+  sal_dropout: 0.4
+  sal_heads: 1
+  sals: 2
+SRGNN:
+Scheduler:
+  decay_factor: 0.9
+  min_lr: 1.0e-06
+  patience: 5
+Train:
+  aug_type: null
+  batch_size: 128
+  eval_freq: 5
+  log_freq: 1
+  loss_type: CE
+  lr: 0.001
+  max_epochs: 1000
+  run_dir: ./run
+  seed: 2023
+  tau: 1.0
+  tensorboard_on: false
+  usage_of_data: Truncated

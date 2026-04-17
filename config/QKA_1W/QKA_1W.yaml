@@ -1,0 +1,120 @@
+Main:
+  dataset: QKA_1W
+  config_files: ./config/
+  output_dir: ./output
+Train:
+  lr: 0.001
+  batch_size: 128
+  max_epochs: 1000
+  log_freq: 1
+  eval_freq: 5
+  seed: 2023
+  tensorboard_on: false
+  run_dir: ./run
+  usage_of_data: Truncated
+  loss_type: BCE
+  aug_type: null
+  tau: 1.0
+DROS:
+  dro_beta: 1.0
+  dro_alpha: 0.0
+CL4SR:
+  cl4sr_n_views: 2
+  cl4sr_aug_type: random
+  cl4sr_cl_type: mean
+  cl4sr_tao: 0.2
+  cl4sr_gamma: 0.7
+  cl4sr_beta: 0.2
+  cl4sr_cl_weight: 0.1
+CoSeRec:
+  coserec_n_views: 2
+  noise_ratio: 0.0
+  aug_seq_threshold: 4
+  coserec_sim_model_type: hybrid
+  coserec_sim_model_name: ItemCF_IUF
+  coserec_aug_warm_up_epochs: 100
+  coserec_aug_type: random
+  coserec_aug_type_for_short: SIM
+  coserec_tao: 0.2
+  coserec_gamma: 0.7
+  coserec_beta: 0.2
+  coserec_sub_rate: 0.1
+  coserec_ins_rate: 0.4
+  max_insert_num_per_pos: 1
+  coserec_cl_weight: 0.1
+DuoRec:
+  contrast: us_x
+  duorec_lmd: 0.1
+  lmd_sem: 0.1
+ICLRec:
+  iclrec_n_views: 2
+  iclrec_noise_ratio: 0.0
+  iclrec_aug_type: random
+  iclrec_tao: 0.2
+  iclrec_gamma: 0.7
+  iclrec_beta: 0.2
+  contrast_type: Hybrid
+  warm_up_epochs: 0
+  seq_repr_type: mean
+  num_intent_clusters: '256'
+  seq_repr_instance_cl_type: concatenate
+  cf_weight: 0.2
+  intent_cf_weight: 0.5
+MCLRec:
+  mclrec_lmd: 0.0
+  mclrec_beta: 0.01
+  use_rl: true
+BIRD:
+  SSL: false
+  mode: SR
+  cov_acti: square
+  ratio: 1.0
+  bird_ptb_cl_type: last
+  perturb_coef: 0.0
+  bird_aug_type: random
+  bird_tao: 0.2
+  bird_gamma: 0.7
+  bird_beta: 0.1
+  rescale_timesteps: true
+  timesteps: 1000
+  sche_name: linear
+  scale: true
+  beta_start: 0.0001
+  beta_end: 0.02
+  hidden_dropout_prob: 0.3
+  diffu_loss_type: BCE
+  btenc_num_blocks: 1
+  btenc_heads: 1
+  attn_dropout_prob: 0.3
+  bidirectional: false
+  ddim_step: 100
+  prob_cl_coef: 0.0
+Optimizer:
+  weight_decay: 0.0
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+Scheduler:
+  decay_factor: 0.9
+  min_lr: 1.0e-06
+  patience: 5
+Model:
+  backbone: null
+  init_std: 0.02
+  pert_init_std: 0.02
+  hidden_dims: 64
+  maxlen: 50
+  'no': 1
+SASRec:
+  sals: 2
+  sal_heads: 1
+  sal_dropout: 0.5
+GRU4Rec:
+  hidden_states: 128
+  num_layers: 2
+  gru_dropout: 0.5
+Caser:
+  nv: 4
+  nh: 8
+  conv_h_maxlen: 10
+  caser_dropout: 0.4
+SRGNN: {}
