@@ -11,10 +11,11 @@ Behavior-Informed Representation Diffusion for Sequential Recommendation
 ***
 
 ## ⚙️ Requirements
-- Python
-- PyTorch
-- NumPy
-- FAISS
+- python==3.7.16
+- pytorch==1.13.1
+- numpy==1.21.5
+- faiss-gpu==1.7.2
+- CUDA 11.7
 ***
 
 ## 🗂️ Dataset
