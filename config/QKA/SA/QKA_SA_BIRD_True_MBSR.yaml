@@ -31,7 +31,7 @@ BIRD:
   bird_aug_type: random
   bird_tao: 0.8
   bird_gamma: 0.3
-  bird_beta: 0.7
+  bird_beta: 0.2
   rescale_timesteps: true
   timesteps: 1000
   sche_name: linear
