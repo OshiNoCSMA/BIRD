@@ -29,20 +29,20 @@ BIRD:
   bird_ptb_cl_type: last
   perturb_coef: 0.0
   bird_aug_type: random
-  bird_tao: 0.8
+  bird_tao: 0.7
   bird_gamma: 0.3
-  bird_beta: 0.7
+  bird_beta: 0.9
   rescale_timesteps: true
   timesteps: 1000
   sche_name: linear
   scale: true
   beta_start: 0.0001
   beta_end: 0.02
-  hidden_dropout_prob: 0.4
+  hidden_dropout_prob: 0.6
   diffu_loss_type: BCE
   btenc_num_blocks: 1
   btenc_heads: 4
-  attn_dropout_prob: 0.4
+  attn_dropout_prob: 0.6
   bidirectional: false
   ddim_step: 100
   prob_cl_coef: 0.1
